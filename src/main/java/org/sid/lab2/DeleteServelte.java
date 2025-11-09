@@ -29,6 +29,7 @@ public class DeleteServelte extends HttpServlet {
             Task taskToRemove=null;
             if (tasks != null ) {
                 String taskName = req.getParameter("taskName");
+
                for(Task t:tasks){
                    if(t.getName().equals(taskName)){
                        taskToRemove=t;

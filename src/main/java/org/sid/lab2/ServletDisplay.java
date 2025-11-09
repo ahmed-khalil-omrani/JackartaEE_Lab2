@@ -40,8 +40,8 @@ public class ServletDisplay extends HttpServlet {
                     out.println("<li>");
                     out.println("<form action=\"deleteServlet\" method=\"get\">" );
                     out.println( t.getName());
-
-                    out.println("<input type=\"submit\" value=\"delete\">" );
+                    out.println("<input type=\"hidden\" name=\"taskName\" value=\""+t.getName()+"\">" );
+                     out.println("<input type=\"submit\" value=\"Delete\"/>");
                     out.println("</form>");
                     out.println("</li>");
 
@@ -50,7 +50,7 @@ public class ServletDisplay extends HttpServlet {
             } else {
                 out.println("<p>No tasks found.</p>");
             }
-
+            out.println("<a href=\"./add.html\" >return to add </a>");
             out.println("</body>");
             out.println("</html>");
 

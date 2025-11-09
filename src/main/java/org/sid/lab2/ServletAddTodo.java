@@ -29,8 +29,9 @@ public class ServletAddTodo extends HttpServlet {
         out.println("<html>");
         out.println("<head><title>Task Added</title></head>");
         out.println("<body>");
-        out.println("<p>task Added with success</p>");
-        out.println("<a href=\"DisplayTODO\" >Display list</a>");
+        out.println("<p>Task Added with success</p>");
+        out.println("<a href=\"DisplayTODO\" >Display list</a><br/><br/>");
+        out.println("<a href=\"./add.html\" >return to add </a>");
         out.println("</body>");
 
 
